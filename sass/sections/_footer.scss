@@ -1,0 +1,84 @@
+@import 'variables';
+
+.footer {
+    background-color: $dark-color;
+    color: $white-color;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: $white-color;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 36px;
+    padding-top: 36px;
+    margin-left: 50px;
+}
+
+.footer-socials img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 50px;
+}
+
+.footer-title {
+    max-width: 450px;
+    font-size: 32px;
+    line-height: 1.3;
+    font-weight: 500;
+}
+
+.footer-phone,
+.footer-email {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.footer-text {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+.footer-bottom {
+    padding-top: 24px;
+    border-top: 1px solid rgba(238, 235, 235, 0.1);
+}
+
+.footer-nav-items {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-nav-item {
+    color: $white-color;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.footer-nav {
+    margin-left: 50px;
+}
+
+.footer-nav-item:hover {
+    color: $orange-color;
+}

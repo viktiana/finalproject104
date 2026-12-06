@@ -1,0 +1,71 @@
+@import 'variables';
+
+.loved-title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 100px;
+    text-transform: uppercase;
+    font-size: 32px;
+    margin-bottom: 100px;
+}
+
+.reviews {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 40px;
+}
+
+.review-text {
+    margin-top: 20px;
+    font-size: 16px;
+    color: gray;
+}
+
+.review-content {
+    background-color: $white-color;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 20px 20px 20px 20px;
+}
+
+.review-btn {
+    display: block;
+    margin: 40px auto 0;
+    padding: 12px 30px;
+    background-color: transparent;
+    border: 1px solid $orange-color;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 250ms ease,
+                color 250ms ease;
+}
+
+.review-btn:hover {
+    background-color: #fd9222;
+    color: white;
+}
+
+.review {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 350px;
+    flex: 1;
+    max-width: 350px;
+}
+
+.review img {
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}

@@ -1,0 +1,59 @@
+@import 'variables';
+
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 100px;
+    height: 100px;
+    background-color: $white-color;
+}
+
+.menu-toggle{
+    display: none;
+}
+
+.logo{
+    color: $black-color;
+    font-size: 24px;
+}
+
+.img-logo{
+    width: 34px;
+    height: 34px;
+}
+
+.header-logo{
+    display: flex;
+    align-items: center;
+}
+
+.header-nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header-nav-item{
+    color: $black-color;
+}
+
+.header-nav-socials{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-nav-inst, .header-nav-x{
+    width: 30px;
+    height: 30px;
+}
+
+.header-nav-items{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header-nav-item:hover {
+    color: $orange-color;
+}

@@ -1,0 +1,92 @@
+@import 'variables';
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: $white-color;
+}
+
+a {
+    text-decoration: none;
+}
+
+span {
+    color: $orange-color;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.products-btns {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.products-btns2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.products-btns2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.orange-btns2,
+.grey-btns2 {
+    display: flex;
+    gap: 8px;
+}
+
+.orange-btn2,
+.grey-btn2 {
+    width: 13px;
+    height: 13px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.orange-btn2 {
+    background-color: $orange-color;
+}
+
+.grey-btn2 {
+    background-color: #c9c5c5;
+}
+
+.products-btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.products-btns .orange-btn,
+.grey-btn {
+    width: 16px;
+    height: 16px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.products-btns .orange-btn {
+    width: 35px;
+    background-color: $orange-color;
+    border-radius: 20px;
+}
+
+.products-btns .grey-btn {
+    background-color: #c9c5c5;
+}

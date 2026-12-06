@@ -1,0 +1,74 @@
+.container-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.scene {
+  margin-top: 60px;
+  width: 270px;
+  height: 270px;
+  perspective: 1000px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: 2s;
+}
+
+.front,
+.back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  font-size: 14px;
+  border-radius: 30px;
+  backface-visibility: hidden;
+}
+
+.front {
+  background-color: #FAFAFA;
+}
+
+.back {
+  background-color: #FAFAFA;
+}
+
+.scene:hover .card {
+  transform: rotateY(180deg);
+}
+
+.front img {
+  width: 100px;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.class-cards-title {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  font-size: 32px;
+  margin-top: 20px;
+  width: 700px;
+}
+
+.class-cards-description {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 10px;
+  margin: 0 100px;
+  width: 500px;
+}
+
+.class-cards-description, .class-cards-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
